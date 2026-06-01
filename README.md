@@ -433,6 +433,12 @@ Los artefactos de análisis (diccionario de datos, matriz de suficiencia y dashb
 | ![Datos desde SQL](Docs/Screenshots/Data%20en%20excel%20dada%20una%20conexi%C3%B3n%20SQL%20y%20campos%20adicionales%20de%20an%C3%A1lisis.png) | Datos importados desde SQL Server con campos adicionales de análisis |
 | ![Tablas pivote](Docs/Screenshots/Tablas%20y%20Tablas%20pivote%20para%20construcci%C3%B3n%20de%20dashboard.png) | Tablas y tablas pivote utilizadas para la construcción del dashboard |
 
+## Dashboard Power BI
+
+| Imagen | Descripción |
+|--------|-------------|
+| ![Dashboard en Power BI](Docs/Screenshots/Dashboard%20en%20Power%20BI.png) | Dashboard en Power BI con indicadores descriptivos, geográficos y tendencias temporales |
+
 ## Observabilidad (Grafana + OpenTelemetry)
 
 | Imagen | Descripción |
